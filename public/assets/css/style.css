@@ -185,3 +185,6 @@ h3{font-size:20px}
 input,textarea{border:1px solid var(--line);background:#fcfbf9}
 .site-footer{background:#1f2123;color:#aeb1b2}
 .footer-bottom{border-top-color:#3a3d3f}
+.brand img{width:auto;height:60px;object-fit:contain}
+.footer-grid .brand img{height:90px;background:#fff;padding:4px}
+@media(max-width:700px){.brand img{height:48px}}
