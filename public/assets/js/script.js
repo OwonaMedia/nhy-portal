@@ -43,7 +43,7 @@
       const french = document.documentElement.lang === 'fr';
       const subject = french ? 'Demande de projet — NHY Construction' : 'Project enquiry — NHY Construction';
       const body = `${french ? 'Nom' : 'Name'}: ${data.get('name')}\n${french ? 'E-mail' : 'Email'}: ${data.get('email')}\n${french ? 'Téléphone' : 'Phone'}: ${data.get('phone') || '—'}\n\n${french ? 'Projet' : 'Project'}:\n${data.get('message')}`;
-      window.location.href = `mailto:Tolicone4@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = `mailto:nhy@nhy.ndasi.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 })();
